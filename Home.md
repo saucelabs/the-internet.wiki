@@ -1,1 +1,1 @@
-Welcome to the the-internet wiki!
+Welcome to the the-internet wiki
